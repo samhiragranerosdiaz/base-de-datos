@@ -68,4 +68,3 @@ Contar suscripciones por plan
 
 ### Punto 39: HAVING
 Planes con 2 o menos suscripciones
->>>>>>> e12fcd93270dc46b76fd96b7a70f9743445469ec
