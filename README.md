@@ -60,11 +60,11 @@ Suma de precios de planes
 ### Punto 37: PRIMARY KEY
 Ver restricciones de una tabla
 
-### Punto 43: JOIN
-Ver canciones con su álbum y artista
-
 ### Punto 38: GROUP BY
 Contar suscripciones por plan
 
 ### Punto 39: HAVING
 Planes con 2 o menos suscripciones
+
+### Punto 43: JOIN
+Ver canciones con su álbum y artista
