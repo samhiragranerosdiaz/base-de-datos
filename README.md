@@ -10,9 +10,9 @@ Proyecto de base de datos para plataforma de música con PostgreSQL.
 - Punto 34: COUNT
 - Punto 35: SUM
 - Punto 37: PRIMARY KEY
-- Punto 43: JOIN
 - Punto 38: GROUP BY
 - Punto 39: HAVING
+- Punto 43: JOIN
 
 ## Tablas
 - usuarios
